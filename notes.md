@@ -9,3 +9,7 @@ git commit -m"new name"
 git config --
 
 git push origin gh-pages
+
+尋找ip位子
+ipconfig/all
+
